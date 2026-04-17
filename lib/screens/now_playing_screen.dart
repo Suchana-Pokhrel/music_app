@@ -59,6 +59,7 @@ class _NowPlayingScreenState extends State<NowPlayingScreen> {
     });
   }
 
+  /// [skipNext] allows to skip to next muscic by updating the current index
   void skipNext() {
     if (currentIndex < widget.playList.length - 1) {
       currentIndex++;
